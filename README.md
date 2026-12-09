@@ -33,35 +33,16 @@ Tenho um interesse especial pela área de Gestão de Projetos, pois me identific
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Linguagens e desenvolvimento**
-
 <div>
   <img src="https://skillicons.dev/icons?i=c,java,php,html,css" />
-</div>
-
-**Frameworks e tecnologias**
-
-- JavaFX
-
-**Banco de dados**
-
-<div>
+  <img src="https://101icons.com/cdn/bi/kanban-fill.svg?color=%23ffffff" width="48" height="48" alt="Kanban"/>
   <img src="https://skillicons.dev/icons?i=mysql" />
-</div>
-
-**Ferramentas e plataformas**
-
-<div>
   <img src="https://skillicons.dev/icons?i=github" />
 </div>
 
----
-
 
 <div align="center">
-
-### Planejar com propósito, compreender com empatia e desenvolver com qualidade.
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=999999&color=58A6FF&center=true&vCenter=true&width=850&lines=Planejar+com+prop%C3%B3sito%2C+compreender+com+empatia+e+desenvolver+com+qualidade." alt="Planejar com propósito, compreender com empatia e desenvolver com qualidade." />
 </div>
 
 
