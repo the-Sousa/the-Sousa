@@ -40,6 +40,7 @@ Tenho um interesse especial pela área de Gestão de Projetos, pois me identific
   <img src="https://skillicons.dev/icons?i=github" />
 </div>
 
+---
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=999999&color=58A6FF&center=true&vCenter=true&width=850&lines=Planejar+com+prop%C3%B3sito%2C+compreender+com+empatia+e+desenvolver+com+qualidade." alt="Planejar com propósito, compreender com empatia e desenvolver com qualidade." />
