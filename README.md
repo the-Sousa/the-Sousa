@@ -13,7 +13,7 @@ Interessado em desenvolvimento de software e resolução de problemas.
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Interessado+em+desenvolvimento+de+software.;Transformando+problemas+em+solu%C3%A7%C3%B5es.;Planejar+com+prop%C3%B3sito%2C+compreender+com+empatia+e+desenvolver+com+qualidade." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Interessado+em+desenvolvimento+de+software.;Transformando+problemas+em+solu%C3%A7%C3%B5es.;Planejamento%2C+empatia+e+qualidade." />
 
 </div>
 
