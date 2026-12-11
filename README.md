@@ -41,7 +41,53 @@ Tenho um interesse especial pela área de Gestão de Projetos, pois me identific
 </div>
 
 ---
+## 🚀 Projetos em destaque
 
+Projetos desenvolvidos com o objetivo de transformar conceitos de programação em aplicações funcionais, explorando diferentes tecnologias, estruturas e soluções.
+
+### ⚽ Simulador de Campeonato
+**Java • JavaFX • FXML • CSS • Maven**
+
+Simulador de campeonatos de futebol no qual o jogador pode criar e gerenciar sua própria equipe, participar de competições e disputar partidas até conquistar o título.
+
+- Gerenciamento de equipes e jogadores.
+- Sistema de treinamento e evolução do elenco.
+- Chaveamento visual e progressão entre fases.
+- Simulação de partidas com placar, minutagem e narração.
+
+[📂 Acessar repositório](https://github.com/the-Sousa/The-Manager-game)
+
+---
+
+### 🧱 Breakout — Classic Game
+**C • Programação estruturada**
+
+Recriação do clássico Breakout, desenvolvida em C, com foco na implementação de mecânicas de jogos e na organização do código por entidades.
+
+- Estruturas independentes para Jogador, Bolinha e Alvo.
+- Movimentação e detecção de colisões.
+- Sistema de destruição de blocos e pontuação.
+- Separação de responsabilidades e modularização.
+
+[📂 Acessar repositório](https://github.com/the-Sousa/BREAKOUT-game)
+
+---
+
+### 🏓 PONG — Classic Game
+**C • Lógica de programação**
+
+Recriação do clássico PONG, explorando conceitos fundamentais da programação em C por meio da construção de um jogo interativo para dois jogadores.
+
+- Movimentação das barras dos jogadores.
+- Sistema de movimentação e colisão da bola.
+- Mecânica de pontuação.
+- Condições de vitória e encerramento da partida.
+
+[📂 Acessar repositório](https://github.com/the-Sousa/PONG-game)
+
+---
+
+**Cada projeto representa uma oportunidade de aprender, experimentar e transformar conhecimento em soluções práticas.**
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=999999&color=58A6FF&center=true&vCenter=true&width=850&lines=Planejar+com+prop%C3%B3sito%2C+compreender+com+empatia+e+desenvolver+com+qualidade." alt="Planejar com propósito, compreender com empatia e desenvolver com qualidade." />
 </div>
